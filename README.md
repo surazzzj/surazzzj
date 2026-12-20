@@ -14,7 +14,7 @@ I’m a passionate developer who enjoys building **responsive, interactive, and 
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://updatedportfoliofinal.netlify.app/" target="_blank">
+  <a href="https://suraj-rawat-portfolio-xi.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://linkedin.com/in/suraj-rawat-510bb1229" target="_blank">
